@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T04:20:01Z",
+  "generated_at": "2026-11-29T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-08-31",
-      "2026-11-28"
+      "2026-09-01",
+      "2026-11-29"
     ],
     "prior": [
-      "2026-06-02",
-      "2026-08-30"
+      "2026-06-03",
+      "2026-08-31"
     ]
   },
   "tags": [
@@ -50,15 +50,15 @@
     {
       "tag": "ai-tools",
       "prior_per_100": 0.0,
-      "current_per_100": 25.2,
-      "delta": 25.2,
+      "current_per_100": 25.3,
+      "delta": 25.3,
       "direction": "rising"
     },
     {
       "tag": "ai-agents",
       "prior_per_100": 0.0,
-      "current_per_100": 23.6,
-      "delta": 23.6,
+      "current_per_100": 23.5,
+      "delta": 23.5,
       "direction": "rising"
     },
     {
@@ -71,8 +71,8 @@
     {
       "tag": "ethics-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 15.7,
-      "delta": 15.7,
+      "current_per_100": 15.6,
+      "delta": 15.6,
       "direction": "rising"
     },
     {
@@ -92,8 +92,8 @@
     {
       "tag": "tutorials",
       "prior_per_100": 0.0,
-      "current_per_100": 8.5,
-      "delta": 8.5,
+      "current_per_100": 8.6,
+      "delta": 8.6,
       "direction": "rising"
     },
     {
