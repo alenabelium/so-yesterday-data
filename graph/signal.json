@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-01T04:20:00Z",
+  "generated_at": "2026-12-02T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-03",
-      "2026-12-01"
+      "2026-09-04",
+      "2026-12-02"
     ],
     "prior": [
-      "2026-06-05",
-      "2026-09-02"
+      "2026-06-06",
+      "2026-09-03"
     ]
   },
   "tags": [
     {
       "tag": "ai-strategy",
       "prior_per_100": 0.0,
-      "current_per_100": 83.9,
-      "delta": 83.9,
+      "current_per_100": 84.0,
+      "delta": 84.0,
       "direction": "rising"
     },
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.4,
-      "delta": 59.4,
+      "current_per_100": 59.3,
+      "delta": 59.3,
       "direction": "rising"
     },
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 40.0,
-      "delta": 40.0,
+      "current_per_100": 40.1,
+      "delta": 40.1,
       "direction": "rising"
     },
     {
       "tag": "productivity",
       "prior_per_100": 0.0,
-      "current_per_100": 31.9,
-      "delta": 31.9,
+      "current_per_100": 31.8,
+      "delta": 31.8,
       "direction": "rising"
     },
     {
@@ -78,15 +78,15 @@
     {
       "tag": "llm-fundamentals",
       "prior_per_100": 0.0,
-      "current_per_100": 14.3,
-      "delta": 14.3,
+      "current_per_100": 14.4,
+      "delta": 14.4,
       "direction": "rising"
     },
     {
       "tag": "coding",
       "prior_per_100": 0.0,
-      "current_per_100": 13.6,
-      "delta": 13.6,
+      "current_per_100": 13.5,
+      "delta": 13.5,
       "direction": "rising"
     },
     {
@@ -99,8 +99,8 @@
     {
       "tag": "crypto",
       "prior_per_100": 0.0,
-      "current_per_100": 1.1,
-      "delta": 1.1,
+      "current_per_100": 1.0,
+      "delta": 1.0,
       "direction": "stable"
     },
     {
@@ -230,6 +230,13 @@
       "direction": "stable"
     },
     {
+      "tag": "ai-research",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
       "tag": "altcoins",
       "prior_per_100": 0.0,
       "current_per_100": 0.1,
@@ -287,6 +294,13 @@
     },
     {
       "tag": "due-diligence",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
+      "tag": "education",
       "prior_per_100": 0.0,
       "current_per_100": 0.1,
       "delta": 0.1,
@@ -542,29 +556,29 @@
     {
       "tag": "ai-strategy",
       "prior_per_100": 0.0,
-      "current_per_100": 83.9,
-      "delta": 83.9,
+      "current_per_100": 84.0,
+      "delta": 84.0,
       "direction": "rising"
     },
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.4,
-      "delta": 59.4,
+      "current_per_100": 59.3,
+      "delta": 59.3,
       "direction": "rising"
     },
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 40.0,
-      "delta": 40.0,
+      "current_per_100": 40.1,
+      "delta": 40.1,
       "direction": "rising"
     },
     {
       "tag": "productivity",
       "prior_per_100": 0.0,
-      "current_per_100": 31.9,
-      "delta": 31.9,
+      "current_per_100": 31.8,
+      "delta": 31.8,
       "direction": "rising"
     },
     {
