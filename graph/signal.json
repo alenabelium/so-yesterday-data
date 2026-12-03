@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T04:20:00Z",
+  "generated_at": "2026-12-03T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-04",
-      "2026-12-02"
+      "2026-09-05",
+      "2026-12-03"
     ],
     "prior": [
-      "2026-06-06",
-      "2026-09-03"
+      "2026-06-07",
+      "2026-09-04"
     ]
   },
   "tags": [
@@ -22,29 +22,29 @@
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.3,
-      "delta": 59.3,
+      "current_per_100": 59.4,
+      "delta": 59.4,
       "direction": "rising"
     },
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 40.1,
-      "delta": 40.1,
+      "current_per_100": 40.0,
+      "delta": 40.0,
       "direction": "rising"
     },
     {
       "tag": "productivity",
       "prior_per_100": 0.0,
-      "current_per_100": 31.8,
-      "delta": 31.8,
+      "current_per_100": 31.7,
+      "delta": 31.7,
       "direction": "rising"
     },
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 27.1,
-      "delta": 27.1,
+      "current_per_100": 27.2,
+      "delta": 27.2,
       "direction": "rising"
     },
     {
@@ -57,15 +57,15 @@
     {
       "tag": "ai-agents",
       "prior_per_100": 0.0,
-      "current_per_100": 23.3,
-      "delta": 23.3,
+      "current_per_100": 23.4,
+      "delta": 23.4,
       "direction": "rising"
     },
     {
       "tag": "ai-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 17.0,
-      "delta": 17.0,
+      "current_per_100": 17.1,
+      "delta": 17.1,
       "direction": "rising"
     },
     {
@@ -92,8 +92,8 @@
     {
       "tag": "tutorials",
       "prior_per_100": 0.0,
-      "current_per_100": 8.6,
-      "delta": 8.6,
+      "current_per_100": 8.5,
+      "delta": 8.5,
       "direction": "rising"
     },
     {
@@ -563,29 +563,29 @@
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.3,
-      "delta": 59.3,
+      "current_per_100": 59.4,
+      "delta": 59.4,
       "direction": "rising"
     },
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 40.1,
-      "delta": 40.1,
+      "current_per_100": 40.0,
+      "delta": 40.0,
       "direction": "rising"
     },
     {
       "tag": "productivity",
       "prior_per_100": 0.0,
-      "current_per_100": 31.8,
-      "delta": 31.8,
+      "current_per_100": 31.7,
+      "delta": 31.7,
       "direction": "rising"
     },
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 27.1,
-      "delta": 27.1,
+      "current_per_100": 27.2,
+      "delta": 27.2,
       "direction": "rising"
     }
   ],
