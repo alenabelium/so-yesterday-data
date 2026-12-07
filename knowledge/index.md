@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base Index"
-generated: "2026-12-06"
+generated: "2026-12-07"
 total_concepts: 125
 ---
 
