@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T04:20:11Z",
+  "generated_at": "2026-12-08T04:20:01Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-09",
-      "2026-12-07"
+      "2026-09-10",
+      "2026-12-08"
     ],
     "prior": [
-      "2026-06-11",
-      "2026-09-08"
+      "2026-06-12",
+      "2026-09-09"
     ]
   },
   "tags": [
@@ -29,8 +29,8 @@
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 39.6,
-      "delta": 39.6,
+      "current_per_100": 39.5,
+      "delta": 39.5,
       "direction": "rising"
     },
     {
@@ -43,8 +43,8 @@
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 27.7,
-      "delta": 27.7,
+      "current_per_100": 27.8,
+      "delta": 27.8,
       "direction": "rising"
     },
     {
@@ -57,36 +57,36 @@
     {
       "tag": "ai-agents",
       "prior_per_100": 0.0,
-      "current_per_100": 23.2,
-      "delta": 23.2,
+      "current_per_100": 23.3,
+      "delta": 23.3,
       "direction": "rising"
     },
     {
       "tag": "ai-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 17.4,
-      "delta": 17.4,
+      "current_per_100": 17.5,
+      "delta": 17.5,
       "direction": "rising"
     },
     {
       "tag": "ethics-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 15.4,
-      "delta": 15.4,
+      "current_per_100": 15.3,
+      "delta": 15.3,
       "direction": "rising"
     },
     {
       "tag": "llm-fundamentals",
       "prior_per_100": 0.0,
-      "current_per_100": 14.5,
-      "delta": 14.5,
+      "current_per_100": 14.6,
+      "delta": 14.6,
       "direction": "rising"
     },
     {
       "tag": "coding",
       "prior_per_100": 0.0,
-      "current_per_100": 13.3,
-      "delta": 13.3,
+      "current_per_100": 13.4,
+      "delta": 13.4,
       "direction": "rising"
     },
     {
@@ -104,14 +104,14 @@
       "direction": "stable"
     },
     {
-      "tag": "prompting",
+      "tag": "product-management",
       "prior_per_100": 0.0,
-      "current_per_100": 0.7,
-      "delta": 0.7,
+      "current_per_100": 0.6,
+      "delta": 0.6,
       "direction": "stable"
     },
     {
-      "tag": "product-management",
+      "tag": "prompting",
       "prior_per_100": 0.0,
       "current_per_100": 0.6,
       "delta": 0.6,
@@ -577,8 +577,8 @@
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 39.6,
-      "delta": 39.6,
+      "current_per_100": 39.5,
+      "delta": 39.5,
       "direction": "rising"
     },
     {
@@ -591,8 +591,8 @@
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 27.7,
-      "delta": 27.7,
+      "current_per_100": 27.8,
+      "delta": 27.8,
       "direction": "rising"
     }
   ],
