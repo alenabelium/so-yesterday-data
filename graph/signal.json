@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T04:20:01Z",
+  "generated_at": "2026-12-10T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-11",
-      "2026-12-09"
+      "2026-09-12",
+      "2026-12-10"
     ],
     "prior": [
-      "2026-06-13",
-      "2026-09-10"
+      "2026-06-14",
+      "2026-09-11"
     ]
   },
   "tags": [
@@ -22,15 +22,15 @@
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.4,
-      "delta": 59.4,
+      "current_per_100": 59.5,
+      "delta": 59.5,
       "direction": "rising"
     },
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 39.5,
-      "delta": 39.5,
+      "current_per_100": 39.4,
+      "delta": 39.4,
       "direction": "rising"
     },
     {
@@ -43,22 +43,22 @@
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 27.8,
-      "delta": 27.8,
+      "current_per_100": 28.0,
+      "delta": 28.0,
       "direction": "rising"
     },
     {
       "tag": "ai-tools",
       "prior_per_100": 0.0,
-      "current_per_100": 25.5,
-      "delta": 25.5,
+      "current_per_100": 25.6,
+      "delta": 25.6,
       "direction": "rising"
     },
     {
       "tag": "ai-agents",
       "prior_per_100": 0.0,
-      "current_per_100": 23.3,
-      "delta": 23.3,
+      "current_per_100": 23.2,
+      "delta": 23.2,
       "direction": "rising"
     },
     {
@@ -570,15 +570,15 @@
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.4,
-      "delta": 59.4,
+      "current_per_100": 59.5,
+      "delta": 59.5,
       "direction": "rising"
     },
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 39.5,
-      "delta": 39.5,
+      "current_per_100": 39.4,
+      "delta": 39.4,
       "direction": "rising"
     },
     {
@@ -591,8 +591,8 @@
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 27.8,
-      "delta": 27.8,
+      "current_per_100": 28.0,
+      "delta": 28.0,
       "direction": "rising"
     }
   ],
