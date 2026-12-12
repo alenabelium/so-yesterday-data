@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-11T04:20:00Z",
+  "generated_at": "2026-12-12T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-13",
-      "2026-12-11"
+      "2026-09-14",
+      "2026-12-12"
     ],
     "prior": [
-      "2026-06-15",
-      "2026-09-12"
+      "2026-06-16",
+      "2026-09-13"
     ]
   },
   "tags": [
     {
       "tag": "ai-strategy",
       "prior_per_100": 0.0,
-      "current_per_100": 84.0,
-      "delta": 84.0,
+      "current_per_100": 83.9,
+      "delta": 83.9,
       "direction": "rising"
     },
     {
@@ -29,8 +29,8 @@
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 39.4,
-      "delta": 39.4,
+      "current_per_100": 39.3,
+      "delta": 39.3,
       "direction": "rising"
     },
     {
@@ -43,8 +43,8 @@
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 28.1,
-      "delta": 28.1,
+      "current_per_100": 28.0,
+      "delta": 28.0,
       "direction": "rising"
     },
     {
@@ -563,8 +563,8 @@
     {
       "tag": "ai-strategy",
       "prior_per_100": 0.0,
-      "current_per_100": 84.0,
-      "delta": 84.0,
+      "current_per_100": 83.9,
+      "delta": 83.9,
       "direction": "rising"
     },
     {
@@ -577,8 +577,8 @@
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 39.4,
-      "delta": 39.4,
+      "current_per_100": 39.3,
+      "delta": 39.3,
       "direction": "rising"
     },
     {
@@ -591,8 +591,8 @@
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 28.1,
-      "delta": 28.1,
+      "current_per_100": 28.0,
+      "delta": 28.0,
       "direction": "rising"
     }
   ],
