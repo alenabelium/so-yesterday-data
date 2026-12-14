@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-13T04:20:00Z",
+  "generated_at": "2026-12-14T04:20:01Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-15",
-      "2026-12-13"
+      "2026-09-16",
+      "2026-12-14"
     ],
     "prior": [
-      "2026-06-17",
-      "2026-09-14"
+      "2026-06-18",
+      "2026-09-15"
     ]
   },
   "tags": [
     {
       "tag": "ai-strategy",
       "prior_per_100": 0.0,
-      "current_per_100": 83.9,
-      "delta": 83.9,
+      "current_per_100": 84.0,
+      "delta": 84.0,
       "direction": "rising"
     },
     {
@@ -36,15 +36,15 @@
     {
       "tag": "productivity",
       "prior_per_100": 0.0,
-      "current_per_100": 31.0,
-      "delta": 31.0,
+      "current_per_100": 30.9,
+      "delta": 30.9,
       "direction": "rising"
     },
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 28.1,
-      "delta": 28.1,
+      "current_per_100": 28.2,
+      "delta": 28.2,
       "direction": "rising"
     },
     {
@@ -57,22 +57,22 @@
     {
       "tag": "ai-agents",
       "prior_per_100": 0.0,
-      "current_per_100": 23.3,
-      "delta": 23.3,
+      "current_per_100": 23.4,
+      "delta": 23.4,
       "direction": "rising"
     },
     {
       "tag": "ai-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 17.6,
-      "delta": 17.6,
+      "current_per_100": 17.5,
+      "delta": 17.5,
       "direction": "rising"
     },
     {
       "tag": "ethics-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 15.1,
-      "delta": 15.1,
+      "current_per_100": 15.0,
+      "delta": 15.0,
       "direction": "rising"
     },
     {
@@ -92,15 +92,15 @@
     {
       "tag": "tutorials",
       "prior_per_100": 0.0,
-      "current_per_100": 8.6,
-      "delta": 8.6,
+      "current_per_100": 8.5,
+      "delta": 8.5,
       "direction": "rising"
     },
     {
       "tag": "crypto",
       "prior_per_100": 0.0,
-      "current_per_100": 1.2,
-      "delta": 1.2,
+      "current_per_100": 1.3,
+      "delta": 1.3,
       "direction": "stable"
     },
     {
@@ -426,6 +426,13 @@
       "direction": "stable"
     },
     {
+      "tag": "payments",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
       "tag": "post-work",
       "prior_per_100": 0.0,
       "current_per_100": 0.1,
@@ -577,8 +584,8 @@
     {
       "tag": "ai-strategy",
       "prior_per_100": 0.0,
-      "current_per_100": 83.9,
-      "delta": 83.9,
+      "current_per_100": 84.0,
+      "delta": 84.0,
       "direction": "rising"
     },
     {
@@ -598,15 +605,15 @@
     {
       "tag": "productivity",
       "prior_per_100": 0.0,
-      "current_per_100": 31.0,
-      "delta": 31.0,
+      "current_per_100": 30.9,
+      "delta": 30.9,
       "direction": "rising"
     },
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 28.1,
-      "delta": 28.1,
+      "current_per_100": 28.2,
+      "delta": 28.2,
       "direction": "rising"
     }
   ],
