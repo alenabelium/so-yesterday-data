@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-14T04:20:01Z",
+  "generated_at": "2026-12-15T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-16",
-      "2026-12-14"
+      "2026-09-17",
+      "2026-12-15"
     ],
     "prior": [
-      "2026-06-18",
-      "2026-09-15"
+      "2026-06-19",
+      "2026-09-16"
     ]
   },
   "tags": [
@@ -29,8 +29,8 @@
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 39.4,
-      "delta": 39.4,
+      "current_per_100": 39.3,
+      "delta": 39.3,
       "direction": "rising"
     },
     {
@@ -71,8 +71,8 @@
     {
       "tag": "ethics-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 15.0,
-      "delta": 15.0,
+      "current_per_100": 15.1,
+      "delta": 15.1,
       "direction": "rising"
     },
     {
@@ -598,8 +598,8 @@
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 39.4,
-      "delta": 39.4,
+      "current_per_100": 39.3,
+      "delta": 39.3,
       "direction": "rising"
     },
     {
