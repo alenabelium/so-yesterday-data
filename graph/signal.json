@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T04:20:00Z",
+  "generated_at": "2026-12-19T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-20",
-      "2026-12-18"
+      "2026-09-21",
+      "2026-12-19"
     ],
     "prior": [
-      "2026-06-22",
-      "2026-09-19"
+      "2026-06-23",
+      "2026-09-20"
     ]
   },
   "tags": [
@@ -22,15 +22,15 @@
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.6,
-      "delta": 59.6,
+      "current_per_100": 59.7,
+      "delta": 59.7,
       "direction": "rising"
     },
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 39.2,
-      "delta": 39.2,
+      "current_per_100": 39.1,
+      "delta": 39.1,
       "direction": "rising"
     },
     {
@@ -43,15 +43,15 @@
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 28.5,
-      "delta": 28.5,
+      "current_per_100": 28.6,
+      "delta": 28.6,
       "direction": "rising"
     },
     {
       "tag": "ai-tools",
       "prior_per_100": 0.0,
-      "current_per_100": 25.5,
-      "delta": 25.5,
+      "current_per_100": 25.6,
+      "delta": 25.6,
       "direction": "rising"
     },
     {
@@ -64,15 +64,15 @@
     {
       "tag": "ai-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 17.5,
-      "delta": 17.5,
+      "current_per_100": 17.4,
+      "delta": 17.4,
       "direction": "rising"
     },
     {
       "tag": "ethics-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 15.1,
-      "delta": 15.1,
+      "current_per_100": 15.0,
+      "delta": 15.0,
       "direction": "rising"
     },
     {
@@ -591,15 +591,15 @@
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.6,
-      "delta": 59.6,
+      "current_per_100": 59.7,
+      "delta": 59.7,
       "direction": "rising"
     },
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 39.2,
-      "delta": 39.2,
+      "current_per_100": 39.1,
+      "delta": 39.1,
       "direction": "rising"
     },
     {
@@ -612,8 +612,8 @@
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 28.5,
-      "delta": 28.5,
+      "current_per_100": 28.6,
+      "delta": 28.6,
       "direction": "rising"
     }
   ],
