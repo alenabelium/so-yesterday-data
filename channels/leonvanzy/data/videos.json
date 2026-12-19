@@ -462,10 +462,178 @@
     "duration": 645
   },
   {
+    "id": "r2y3motAPc0",
+    "upload_date": "20260910",
+    "title": "Design System",
+    "duration": 387
+  },
+  {
+    "id": "QPVetTc_Hpg",
+    "upload_date": "20260910",
+    "title": "Agent Rules",
+    "duration": 247
+  },
+  {
+    "id": "k7XQOqnf-r8",
+    "upload_date": "20260910",
+    "title": "Tech Stack",
+    "duration": 208
+  },
+  {
+    "id": "z7U4OJxjpR0",
+    "upload_date": "20260910",
+    "title": "Intro",
+    "duration": 208
+  },
+  {
+    "id": "4muPZvsplFA",
+    "upload_date": "20260910",
+    "title": "Create Video Animations with Coding Agents",
+    "duration": 380
+  },
+  {
+    "id": "xK7t0M4ZQnM",
+    "upload_date": "20260910",
+    "title": "Git and Version Control",
+    "duration": 945
+  },
+  {
+    "id": "dgxOrq5XOvk",
+    "upload_date": "20260910",
+    "title": "Setting Up Your Environment",
+    "duration": 827
+  },
+  {
+    "id": "8N6bb2D8CMQ",
+    "upload_date": "20260910",
+    "title": "Which Model is right for you?",
+    "duration": 441
+  },
+  {
+    "id": "gSYXTHtHRDQ",
+    "upload_date": "20260910",
+    "title": "Which Tool is right for You?",
+    "duration": 966
+  },
+  {
+    "id": "1N4NsQVrLcU",
+    "upload_date": "20260910",
+    "title": "Plan Mode",
+    "duration": 625
+  },
+  {
+    "id": "RjNVUlm7eLw",
+    "upload_date": "20260910",
+    "title": "Agent Memory",
+    "duration": 900
+  },
+  {
+    "id": "Z0zpHt4Ck9s",
+    "upload_date": "20260910",
+    "title": "Model context protocol",
+    "duration": 1148
+  },
+  {
+    "id": "hOtF5fGnl-U",
+    "upload_date": "20260910",
+    "title": "Skills vs Custom Commands",
+    "duration": 306
+  },
+  {
+    "id": "acX49w54oWo",
+    "upload_date": "20260910",
+    "title": "Skills vs mcp",
+    "duration": 662
+  },
+  {
+    "id": "hnjTXa-eTCg",
+    "upload_date": "20260910",
+    "title": "Agent Skills",
+    "duration": 1045
+  },
+  {
+    "id": "pUmwRFlX41Q",
+    "upload_date": "20260910",
+    "title": "Sub-Agents",
+    "duration": 886
+  },
+  {
+    "id": "N90QH0HTGRc",
+    "upload_date": "20260910",
+    "title": "Models and providers",
+    "duration": 746
+  },
+  {
+    "id": "02cjXsrvkEE",
+    "upload_date": "20260910",
+    "title": "Context Windows",
+    "duration": 744
+  },
+  {
+    "id": "TBNG1t2nJXo",
+    "upload_date": "20260910",
+    "title": "LLMs vs Agents",
+    "duration": 631
+  },
+  {
+    "id": "qR6xkHEXb2Y",
+    "upload_date": "20260910",
+    "title": "What Are Tokens",
+    "duration": 985
+  },
+  {
+    "id": "Hq_ZQ2F4m30",
+    "upload_date": "20260910",
+    "title": "Vibe Coding vs Agentic Coding",
+    "duration": 640
+  },
+  {
+    "id": "NUXDijJB4EY",
+    "upload_date": "20260910",
+    "title": "Welcome 👋",
+    "duration": 171
+  },
+  {
+    "id": "t0aBe91if9U",
+    "upload_date": "20260912",
+    "title": "Planning The App",
+    "duration": 580
+  },
+  {
+    "id": "wpr4Pa_iCHA",
+    "upload_date": "20260912",
+    "title": "Environment",
+    "duration": 504
+  },
+  {
+    "id": "cePervEE0Sk",
+    "upload_date": "20260912",
+    "title": "Augment (Skills & MCP)",
+    "duration": 508
+  },
+  {
     "id": "gYtQ1LKSgXY",
     "upload_date": "20260914",
     "title": "The Harness That Runs Claude Code and Codex Together",
     "duration": 831
+  },
+  {
+    "id": "lKZMeCz9KsU",
+    "upload_date": "20260915",
+    "title": "Deploy The App",
+    "duration": 1036
+  },
+  {
+    "id": "wlI0WX0LB5Y",
+    "upload_date": "20260915",
+    "title": "Auditing The Code",
+    "duration": 120
+  },
+  {
+    "id": "90hajN8GcXU",
+    "upload_date": "20260915",
+    "title": "Building The App",
+    "duration": 592
   },
   {
     "id": "vr_iCHPY8yI",
@@ -474,16 +642,166 @@
     "duration": 773
   },
   {
+    "id": "rALt5ZfI6VU",
+    "upload_date": "20260917",
+    "title": "Scaffolding the Project With One Command",
+    "duration": 929
+  },
+  {
+    "id": "I-TywEI8824",
+    "upload_date": "20260917",
+    "title": "Choosing Our Tech Stack",
+    "duration": 354
+  },
+  {
+    "id": "RrsBOouZ0vc",
+    "upload_date": "20260917",
+    "title": "Project Kickoff: Introducing Get Images",
+    "duration": 610
+  },
+  {
+    "id": "yD8NkJEB9q4",
+    "upload_date": "20260917",
+    "title": "Enforcing Your Design System Automatically",
+    "duration": 464
+  },
+  {
+    "id": "2bnHP6ygaAI",
+    "upload_date": "20260917",
+    "title": "Designing Your UI with Claude Design",
+    "duration": 514
+  },
+  {
+    "id": "mn1wAe6hOLk",
+    "upload_date": "20260917",
+    "title": "Using Google Stitch to Design Before You Build",
+    "duration": 468
+  },
+  {
+    "id": "-aosLU8z5y0",
+    "upload_date": "20260917",
+    "title": "Creating a Design System from an Image",
+    "duration": 244
+  },
+  {
+    "id": "_gh61PniEJ0",
+    "upload_date": "20260917",
+    "title": "Creating a Design System from an Existing Website",
+    "duration": 333
+  },
+  {
+    "id": "si5yNkTfbA4",
+    "upload_date": "20260917",
+    "title": "Escaping AI Slop with the Front-End Design Skill",
+    "duration": 389
+  },
+  {
+    "id": "OuG8vmkt5mQ",
+    "upload_date": "20260917",
+    "title": "Building a Complete Design System from a Template",
+    "duration": 490
+  },
+  {
+    "id": "R8ejWmc8zKU",
+    "upload_date": "20260917",
+    "title": "Design System Fundamentals",
+    "duration": 488
+  },
+  {
     "id": "u2vaM7ppzuE",
     "upload_date": "20260918",
     "title": "I Built Smol Coder, the Best Free Claude Code",
     "duration": 874
   },
   {
+    "id": "HsyxtthOntA",
+    "upload_date": "20260918",
+    "title": "The Blueprint for Our Agent-Ready SaaS App",
+    "duration": 967
+  },
+  {
+    "id": "541N-eXD6ZM",
+    "upload_date": "20260918",
+    "title": "Crafting a Design System (Removing AI Slop)",
+    "duration": 1137
+  },
+  {
+    "id": "PFfUQhtVNJo",
+    "upload_date": "20260918",
+    "title": "Shipping Our App to the World",
+    "duration": 1056
+  },
+  {
+    "id": "CtgbQUUEeM0",
+    "upload_date": "20260918",
+    "title": "Adding Social Sign-In with Google",
+    "duration": 372
+  },
+  {
     "id": "1bfeWX1z6TE",
     "upload_date": "20260921",
     "title": "GPT-6 Astra + Fable 5.1 Built a Game in 20 Minutes",
     "duration": 521
+  },
+  {
+    "id": "6ckNk21bEZM",
+    "upload_date": "20260921",
+    "title": "Now Let's Build Our Admin Dashboard",
+    "duration": 821
+  },
+  {
+    "id": "kO16oGNDDcc",
+    "upload_date": "20260921",
+    "title": "Sending Real Emails From Our App",
+    "duration": 394
+  },
+  {
+    "id": "in7yrPuOqDw",
+    "upload_date": "20260921",
+    "title": "Adding Analytics",
+    "duration": 308
+  },
+  {
+    "id": "Hc8IW5ijP4Q",
+    "upload_date": "20260921",
+    "title": "Packaging a Skill the World Can Install",
+    "duration": 912
+  },
+  {
+    "id": "hCcZZ0Z1u0U",
+    "upload_date": "20260921",
+    "title": "Now Let's Build Our Remote MCP Server",
+    "duration": 1847
+  },
+  {
+    "id": "INejRf_vwdQ",
+    "upload_date": "20260921",
+    "title": "Opening Our App to Agents and Automations",
+    "duration": 1217
+  },
+  {
+    "id": "LfRxac0yQj8",
+    "upload_date": "20260921",
+    "title": "Time to Get Paid: Wiring Up Polar Payments",
+    "duration": 2454
+  },
+  {
+    "id": "3PGhhtl6eSA",
+    "upload_date": "20260921",
+    "title": "How to Run a Security Audit on Your App",
+    "duration": 340
+  },
+  {
+    "id": "iJfiKiQKUn0",
+    "upload_date": "20260921",
+    "title": "Locking Down Image Generation with Credits",
+    "duration": 770
+  },
+  {
+    "id": "V6CI2reZyRY",
+    "upload_date": "20260921",
+    "title": "Let's Generate Some Real Images (Service Layer)",
+    "duration": 1402
   },
   {
     "id": "AsvzMlLyQ38",
