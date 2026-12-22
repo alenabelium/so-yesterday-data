@@ -1,0 +1,1485 @@
+---
+title: "Bitcoin Has NEVER Done This Before"
+video_id: 8t_7eTxETyg
+date: 2026-12-20
+url: https://www.youtube.com/watch?v=8t_7eTxETyg
+channel: Coin Bureau
+tags:
+  - ai-strategy
+  - ai-tools
+transcript: ../transcripts/2026-12-20-bitcoin-has-never-done-this-before.md
+relevant: false
+knowledge: false
+highlight: false
+---
+
+# Bitcoin Has NEVER Done This Before
+
+## Executive Summary
+
+This video analyzes the current Bitcoin bear market, comparing it to previous cycles in 2018 and 2022. It argues that while the four-year cycle's timing held (peak 18 months post-halving), the current downturn is uniquely prolonged and shallow, driven by institutional players and macroeconomic factors rather than crypto-native crises. The analysis highlights that retail investors are largely absent, and new supply from miners no longer dictates price, suggesting the traditional cycle may be losing its predictive power.
+
+## Key Points
+
+- T
+- h
+- e
+-  
+- f
+- o
+- u
+- r
+- -
+- y
+- e
+- a
+- r
+-  
+- c
+- y
+- c
+- l
+- e
+- '
+- s
+-  
+- t
+- i
+- m
+- i
+- n
+- g
+-  
+- h
+- e
+- l
+- d
+- ,
+-  
+- w
+- i
+- t
+- h
+-  
+- B
+- i
+- t
+- c
+- o
+- i
+- n
+-  
+- p
+- e
+- a
+- k
+- i
+- n
+- g
+-  
+- a
+- t
+-  
+- ~
+- $
+- 1
+- 2
+- 6
+- ,
+- 0
+- 0
+- 0
+-  
+- i
+- n
+-  
+- O
+- c
+- t
+- o
+- b
+- e
+- r
+-  
+- 2
+- 0
+- 2
+- 5
+- ,
+-  
+- 1
+- 8
+-  
+- m
+- o
+- n
+- t
+- h
+- s
+-  
+- a
+- f
+- t
+- e
+- r
+-  
+- t
+- h
+- e
+-  
+- h
+- a
+- l
+- v
+- i
+- n
+- g
+- ,
+-  
+- b
+- u
+- t
+-  
+- t
+- h
+- e
+-  
+- s
+- u
+- b
+- s
+- e
+- q
+- u
+- e
+- n
+- t
+-  
+- b
+- e
+- a
+- r
+-  
+- m
+- a
+- r
+- k
+- e
+- t
+-  
+- h
+- a
+- s
+-  
+- l
+- a
+- s
+- t
+- e
+- d
+-  
+- 1
+- 4
+-  
+- m
+- o
+- n
+- t
+- h
+- s
+-  
+- a
+- n
+- d
+-  
+- f
+- a
+- l
+- l
+- e
+- n
+-  
+- o
+- n
+- l
+- y
+-  
+- 6
+- 6
+- %
+-  
+- f
+- r
+- o
+- m
+-  
+- p
+- e
+- a
+- k
+- ,
+-  
+- c
+- o
+- m
+- p
+- a
+- r
+- e
+- d
+-  
+- t
+- o
+-  
+- ~
+- 1
+-  
+- y
+- e
+- a
+- r
+-  
+- a
+- n
+- d
+-  
+- 7
+- 8
+- -
+- 8
+- 4
+- %
+-  
+- d
+- r
+- o
+- p
+- s
+-  
+- i
+- n
+-  
+- p
+- r
+- i
+- o
+- r
+-  
+- c
+- y
+- c
+- l
+- e
+- s
+- .
+-  
+- [
+- 0
+- 0
+- :
+- 0
+- 6
+- :
+- 0
+- 2
+- ]
+- (
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- w
+- w
+- w
+- .
+- y
+- o
+- u
+- t
+- u
+- b
+- e
+- .
+- c
+- o
+- m
+- /
+- w
+- a
+- t
+- c
+- h
+- ?
+- v
+- =
+- V
+- I
+- D
+- E
+- O
+- _
+- I
+- D
+- &
+- t
+- =
+- 3
+- 6
+- 2
+- )
+-  
+- T
+- h
+- e
+-  
+- c
+- u
+- r
+- r
+- e
+- n
+- t
+-  
+- b
+- e
+- a
+- r
+-  
+- m
+- a
+- r
+- k
+- e
+- t
+-  
+- l
+- a
+- c
+- k
+- s
+-  
+- a
+-  
+- c
+- r
+- y
+- p
+- t
+- o
+- -
+- n
+- a
+- t
+- i
+- v
+- e
+-  
+- c
+- r
+- i
+- s
+- i
+- s
+- ;
+-  
+- t
+- h
+- e
+-  
+- l
+- a
+- r
+- g
+- e
+- s
+- t
+-  
+- l
+- i
+- q
+- u
+- i
+- d
+- a
+- t
+- i
+- o
+- n
+-  
+- e
+- v
+- e
+- n
+- t
+-  
+- i
+- n
+-  
+- h
+- i
+- s
+- t
+- o
+- r
+- y
+-  
+- (
+- O
+- c
+- t
+-  
+- 2
+- 0
+- 2
+- 5
+- )
+-  
+- d
+- i
+- d
+- n
+- '
+- t
+-  
+- b
+- r
+- e
+- a
+- k
+-  
+- a
+- n
+- y
+-  
+- e
+- x
+- c
+- h
+- a
+- n
+- g
+- e
+- ,
+-  
+- a
+- n
+- d
+-  
+- t
+- h
+- e
+-  
+- d
+- e
+- c
+- l
+- i
+- n
+- e
+-  
+- h
+- a
+- s
+-  
+- b
+- e
+- e
+- n
+-  
+- d
+- r
+- i
+- v
+- e
+- n
+-  
+- b
+- y
+-  
+- e
+- x
+- t
+- e
+- r
+- n
+- a
+- l
+-  
+- f
+- a
+- c
+- t
+- o
+- r
+- s
+-  
+- l
+- i
+- k
+- e
+-  
+- F
+- e
+- d
+-  
+- r
+- a
+- t
+- e
+-  
+- h
+- i
+- k
+- e
+- s
+-  
+- a
+- n
+- d
+-  
+- h
+- e
+- d
+- g
+- e
+-  
+- f
+- u
+- n
+- d
+-  
+- u
+- n
+- w
+- i
+- n
+- d
+- i
+- n
+- g
+-  
+- o
+- f
+-  
+- b
+- a
+- s
+- i
+- s
+-  
+- t
+- r
+- a
+- d
+- e
+- s
+- .
+-  
+- [
+- 0
+- 0
+- :
+- 0
+- 7
+- :
+- 0
+- 6
+- ]
+- (
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- w
+- w
+- w
+- .
+- y
+- o
+- u
+- t
+- u
+- b
+- e
+- .
+- c
+- o
+- m
+- /
+- w
+- a
+- t
+- c
+- h
+- ?
+- v
+- =
+- V
+- I
+- D
+- E
+- O
+- _
+- I
+- D
+- &
+- t
+- =
+- 4
+- 2
+- 6
+- )
+-  
+- M
+- a
+- r
+- k
+- e
+- t
+-  
+- c
+- o
+- m
+- p
+- o
+- s
+- i
+- t
+- i
+- o
+- n
+-  
+- h
+- a
+- s
+-  
+- s
+- h
+- i
+- f
+- t
+- e
+- d
+- :
+-  
+- r
+- e
+- t
+- a
+- i
+- l
+-  
+- i
+- n
+- v
+- e
+- s
+- t
+- o
+- r
+- s
+-  
+- w
+- e
+- r
+- e
+-  
+- n
+- e
+- t
+-  
+- s
+- e
+- l
+- l
+- e
+- r
+- s
+-  
+- i
+- n
+-  
+- 2
+- 0
+- 2
+- 5
+- ,
+-  
+- w
+- h
+- i
+- l
+- e
+-  
+- i
+- n
+- s
+- t
+- i
+- t
+- u
+- t
+- i
+- o
+- n
+- s
+-  
+- (
+- E
+- T
+- F
+- s
+- ,
+-  
+- c
+- o
+- m
+- p
+- a
+- n
+- i
+- e
+- s
+- )
+-  
+- n
+- o
+- w
+-  
+- h
+- o
+- l
+- d
+-  
+- ~
+- 1
+- 2
+- %
+-  
+- o
+- f
+-  
+- B
+- i
+- t
+- c
+- o
+- i
+- n
+- ,
+-  
+- a
+- n
+- d
+-  
+- o
+- n
+- e
+-  
+- c
+- o
+- m
+- p
+- a
+- n
+- y
+-  
+- (
+- S
+- t
+- r
+- a
+- t
+- e
+- g
+- y
+- )
+-  
+- b
+- o
+- u
+- g
+- h
+- t
+-  
+- m
+- o
+- r
+- e
+-  
+- c
+- o
+- i
+- n
+- s
+-  
+- t
+- h
+- a
+- n
+-  
+- a
+- l
+- l
+-  
+- m
+- i
+- n
+- e
+- r
+- s
+-  
+- m
+- i
+- n
+- e
+- d
+-  
+- i
+- n
+-  
+- 2
+- 0
+- 2
+- 6
+- ,
+-  
+- y
+- e
+- t
+-  
+- p
+- r
+- i
+- c
+- e
+-  
+- s
+- t
+- i
+- l
+- l
+-  
+- f
+- e
+- l
+- l
+-  
+- ~
+- 5
+- 0
+- %
+- .
+-  
+- [
+- 0
+- 0
+- :
+- 0
+- 8
+- :
+- 0
+- 5
+- ]
+- (
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- w
+- w
+- w
+- .
+- y
+- o
+- u
+- t
+- u
+- b
+- e
+- .
+- c
+- o
+- m
+- /
+- w
+- a
+- t
+- c
+- h
+- ?
+- v
+- =
+- V
+- I
+- D
+- E
+- O
+- _
+- I
+- D
+- &
+- t
+- =
+- 4
+- 8
+- 5
+- )
+-  
+- F
+- e
+- a
+- r
+-  
+- a
+- n
+- d
+-  
+- v
+- a
+- l
+- u
+- a
+- t
+- i
+- o
+- n
+-  
+- m
+- e
+- t
+- r
+- i
+- c
+- s
+-  
+- d
+- i
+- v
+- e
+- r
+- g
+- e
+- :
+-  
+- t
+- h
+- e
+-  
+- F
+- e
+- a
+- r
+-  
+- &
+-  
+- G
+- r
+- e
+- e
+- d
+-  
+- I
+- n
+- d
+- e
+- x
+-  
+- h
+- i
+- t
+-  
+- r
+- e
+- c
+- o
+- r
+- d
+-  
+- l
+- o
+- w
+- s
+-  
+- (
+- 5
+- )
+- ,
+-  
+- b
+- u
+- t
+-  
+- B
+- i
+- t
+- c
+- o
+- i
+- n
+- '
+- s
+-  
+- p
+- r
+- i
+- c
+- e
+-  
+- i
+- s
+-  
+- o
+- n
+- l
+- y
+-  
+- 1
+- 5
+- -
+- 2
+- 0
+- %
+-  
+- b
+- e
+- l
+- o
+- w
+-  
+- r
+- e
+- a
+- l
+- i
+- z
+- e
+- d
+-  
+- p
+- r
+- i
+- c
+- e
+-  
+- (
+- v
+- s
+- .
+-  
+- 2
+- 5
+- -
+- 4
+- 4
+- %
+-  
+- i
+- n
+-  
+- p
+- a
+- s
+- t
+-  
+- b
+- o
+- t
+- t
+- o
+- m
+- s
+- )
+- ,
+-  
+- i
+- n
+- d
+- i
+- c
+- a
+- t
+- i
+- n
+- g
+-  
+- a
+-  
+- d
+- i
+- f
+- f
+- e
+- r
+- e
+- n
+- t
+-  
+- k
+- i
+- n
+- d
+-  
+- o
+- f
+-  
+- c
+- a
+- p
+- i
+- t
+- u
+- l
+- a
+- t
+- i
+- o
+- n
+- .
+-  
+- [
+- 0
+- 0
+- :
+- 1
+- 0
+- :
+- 2
+- 6
+- ]
+- (
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- w
+- w
+- w
+- .
+- y
+- o
+- u
+- t
+- u
+- b
+- e
+- .
+- c
+- o
+- m
+- /
+- w
+- a
+- t
+- c
+- h
+- ?
+- v
+- =
+- V
+- I
+- D
+- E
+- O
+- _
+- I
+- D
+- &
+- t
+- =
+- 6
+- 2
+- 6
+- )
+-  
+- T
+- h
+- e
+-  
+- v
+- i
+- d
+- e
+- o
+-  
+- c
+- o
+- n
+- c
+- l
+- u
+- d
+- e
+- s
+-  
+- t
+- h
+- a
+- t
+-  
+- t
+- h
+- e
+-  
+- f
+- o
+- u
+- r
+- -
+- y
+- e
+- a
+- r
+-  
+- c
+- y
+- c
+- l
+- e
+- '
+- s
+-  
+- r
+- e
+- l
+- i
+- a
+- b
+- i
+- l
+- i
+- t
+- y
+-  
+- i
+- s
+-  
+- f
+- a
+- d
+- i
+- n
+- g
+-  
+- b
+- e
+- c
+- a
+- u
+- s
+- e
+-  
+- t
+- h
+- e
+-  
+- f
+- o
+- r
+- c
+- e
+- s
+-  
+- t
+- h
+- a
+- t
+-  
+- m
+- a
+- d
+- e
+-  
+- i
+- t
+-  
+- w
+- o
+- r
+- k
+- —
+- r
+- e
+- t
+- a
+- i
+- l
+-  
+- d
+- o
+- m
+- i
+- n
+- a
+- n
+- c
+- e
+-  
+- a
+- n
+- d
+-  
+- m
+- i
+- n
+- e
+- r
+-  
+- s
+- u
+- p
+- p
+- l
+- y
+-  
+- i
+- m
+- p
+- a
+- c
+- t
+- —
+- a
+- r
+- e
+-  
+- l
+- o
+- s
+- i
+- n
+- g
+-  
+- i
+- n
+- f
+- l
+- u
+- e
+- n
+- c
+- e
+- ,
+-  
+- m
+- a
+- k
+- i
+- n
+- g
+-  
+- i
+- t
+-  
+- d
+- a
+- n
+- g
+- e
+- r
+- o
+- u
+- s
+-  
+- t
+- o
+-  
+- e
+- x
+- p
+- e
+- c
+- t
+-  
+- a
+-  
+- s
+- i
+- m
+- i
+- l
+- a
+- r
+-  
+- b
+- o
+- t
+- t
+- o
+- m
+- .
+-  
+- [
+- 0
+- 0
+- :
+- 1
+- 2
+- :
+- 3
+- 3
+- ]
+- (
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- w
+- w
+- w
+- .
+- y
+- o
+- u
+- t
+- u
+- b
+- e
+- .
+- c
+- o
+- m
+- /
+- w
+- a
+- t
+- c
+- h
+- ?
+- v
+- =
+- V
+- I
+- D
+- E
+- O
+- _
+- I
+- D
+- &
+- t
+- =
+- 7
+- 5
+- 3
+- )
