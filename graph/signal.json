@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-23T04:20:00Z",
+  "generated_at": "2026-12-24T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-25",
-      "2026-12-23"
+      "2026-09-26",
+      "2026-12-24"
     ],
     "prior": [
-      "2026-06-27",
-      "2026-09-24"
+      "2026-06-28",
+      "2026-09-25"
     ]
   },
   "tags": [
     {
       "tag": "ai-strategy",
       "prior_per_100": 0.0,
-      "current_per_100": 84.2,
-      "delta": 84.2,
+      "current_per_100": 83.9,
+      "delta": 83.9,
       "direction": "rising"
     },
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.8,
-      "delta": 59.8,
+      "current_per_100": 59.6,
+      "delta": 59.6,
       "direction": "rising"
     },
     {
@@ -36,8 +36,8 @@
     {
       "tag": "productivity",
       "prior_per_100": 0.0,
-      "current_per_100": 30.5,
-      "delta": 30.5,
+      "current_per_100": 30.3,
+      "delta": 30.3,
       "direction": "rising"
     },
     {
@@ -50,15 +50,15 @@
     {
       "tag": "ai-tools",
       "prior_per_100": 0.0,
-      "current_per_100": 25.3,
-      "delta": 25.3,
+      "current_per_100": 25.2,
+      "delta": 25.2,
       "direction": "rising"
     },
     {
       "tag": "ai-agents",
       "prior_per_100": 0.0,
-      "current_per_100": 23.2,
-      "delta": 23.2,
+      "current_per_100": 23.1,
+      "delta": 23.1,
       "direction": "rising"
     },
     {
@@ -78,29 +78,29 @@
     {
       "tag": "llm-fundamentals",
       "prior_per_100": 0.0,
-      "current_per_100": 14.7,
-      "delta": 14.7,
+      "current_per_100": 14.6,
+      "delta": 14.6,
       "direction": "rising"
     },
     {
       "tag": "coding",
       "prior_per_100": 0.0,
-      "current_per_100": 12.6,
-      "delta": 12.6,
+      "current_per_100": 12.5,
+      "delta": 12.5,
       "direction": "rising"
     },
     {
       "tag": "tutorials",
       "prior_per_100": 0.0,
-      "current_per_100": 8.3,
-      "delta": 8.3,
+      "current_per_100": 8.2,
+      "delta": 8.2,
       "direction": "rising"
     },
     {
       "tag": "crypto",
       "prior_per_100": 0.0,
-      "current_per_100": 1.4,
-      "delta": 1.4,
+      "current_per_100": 1.5,
+      "delta": 1.5,
       "direction": "stable"
     },
     {
@@ -111,6 +111,13 @@
       "direction": "stable"
     },
     {
+      "tag": "bitcoin",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.6,
+      "delta": 0.6,
+      "direction": "stable"
+    },
+    {
       "tag": "product-management",
       "prior_per_100": 0.0,
       "current_per_100": 0.6,
@@ -118,14 +125,14 @@
       "direction": "stable"
     },
     {
-      "tag": "bitcoin",
+      "tag": "economics",
       "prior_per_100": 0.0,
       "current_per_100": 0.4,
       "delta": 0.4,
       "direction": "stable"
     },
     {
-      "tag": "economics",
+      "tag": "market-analysis",
       "prior_per_100": 0.0,
       "current_per_100": 0.4,
       "delta": 0.4,
@@ -147,13 +154,6 @@
     },
     {
       "tag": "macro",
-      "prior_per_100": 0.0,
-      "current_per_100": 0.3,
-      "delta": 0.3,
-      "direction": "stable"
-    },
-    {
-      "tag": "market-analysis",
       "prior_per_100": 0.0,
       "current_per_100": 0.3,
       "delta": 0.3,
@@ -391,7 +391,35 @@
       "direction": "stable"
     },
     {
+      "tag": "investing",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
+      "tag": "investment-strategy",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
       "tag": "long-covid",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
+      "tag": "macro-outlook",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
+      "tag": "market-cycles",
       "prior_per_100": 0.0,
       "current_per_100": 0.1,
       "delta": 0.1,
@@ -573,7 +601,21 @@
       "direction": "stable"
     },
     {
+      "tag": "trading-psychology",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
       "tag": "treasury",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
+      "tag": "treasury-bonds",
       "prior_per_100": 0.0,
       "current_per_100": 0.1,
       "delta": 0.1,
@@ -584,15 +626,15 @@
     {
       "tag": "ai-strategy",
       "prior_per_100": 0.0,
-      "current_per_100": 84.2,
-      "delta": 84.2,
+      "current_per_100": 83.9,
+      "delta": 83.9,
       "direction": "rising"
     },
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.8,
-      "delta": 59.8,
+      "current_per_100": 59.6,
+      "delta": 59.6,
       "direction": "rising"
     },
     {
@@ -605,8 +647,8 @@
     {
       "tag": "productivity",
       "prior_per_100": 0.0,
-      "current_per_100": 30.5,
-      "delta": 30.5,
+      "current_per_100": 30.3,
+      "delta": 30.3,
       "direction": "rising"
     },
     {
