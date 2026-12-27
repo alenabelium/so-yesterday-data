@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-26T04:20:00Z",
+  "generated_at": "2026-12-27T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-28",
-      "2026-12-26"
+      "2026-09-29",
+      "2026-12-27"
     ],
     "prior": [
-      "2026-06-30",
-      "2026-09-27"
+      "2026-07-01",
+      "2026-09-28"
     ]
   },
   "tags": [
     {
       "tag": "ai-strategy",
       "prior_per_100": 0.0,
-      "current_per_100": 83.7,
-      "delta": 83.7,
+      "current_per_100": 83.6,
+      "delta": 83.6,
       "direction": "rising"
     },
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.6,
-      "delta": 59.6,
+      "current_per_100": 59.8,
+      "delta": 59.8,
       "direction": "rising"
     },
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 38.7,
-      "delta": 38.7,
-      "direction": "rising"
-    },
-    {
-      "tag": "productivity",
-      "prior_per_100": 0.0,
-      "current_per_100": 30.1,
-      "delta": 30.1,
+      "current_per_100": 38.5,
+      "delta": 38.5,
       "direction": "rising"
     },
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 29.7,
-      "delta": 29.7,
+      "current_per_100": 30.0,
+      "delta": 30.0,
+      "direction": "rising"
+    },
+    {
+      "tag": "productivity",
+      "prior_per_100": 0.0,
+      "current_per_100": 29.9,
+      "delta": 29.9,
       "direction": "rising"
     },
     {
@@ -57,43 +57,43 @@
     {
       "tag": "ai-agents",
       "prior_per_100": 0.0,
-      "current_per_100": 23.1,
-      "delta": 23.1,
+      "current_per_100": 23.0,
+      "delta": 23.0,
       "direction": "rising"
     },
     {
       "tag": "ai-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 16.7,
-      "delta": 16.7,
+      "current_per_100": 16.6,
+      "delta": 16.6,
       "direction": "rising"
     },
     {
       "tag": "ethics-safety",
       "prior_per_100": 0.0,
-      "current_per_100": 14.5,
-      "delta": 14.5,
+      "current_per_100": 14.4,
+      "delta": 14.4,
       "direction": "rising"
     },
     {
       "tag": "llm-fundamentals",
       "prior_per_100": 0.0,
-      "current_per_100": 14.5,
-      "delta": 14.5,
+      "current_per_100": 14.3,
+      "delta": 14.3,
       "direction": "rising"
     },
     {
       "tag": "coding",
       "prior_per_100": 0.0,
-      "current_per_100": 12.3,
-      "delta": 12.3,
+      "current_per_100": 12.2,
+      "delta": 12.2,
       "direction": "rising"
     },
     {
       "tag": "tutorials",
       "prior_per_100": 0.0,
-      "current_per_100": 8.3,
-      "delta": 8.3,
+      "current_per_100": 8.2,
+      "delta": 8.2,
       "direction": "rising"
     },
     {
@@ -132,6 +132,13 @@
       "direction": "stable"
     },
     {
+      "tag": "ethereum",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.4,
+      "delta": 0.4,
+      "direction": "stable"
+    },
+    {
       "tag": "macro",
       "prior_per_100": 0.0,
       "current_per_100": 0.4,
@@ -147,13 +154,6 @@
     },
     {
       "tag": "defi",
-      "prior_per_100": 0.0,
-      "current_per_100": 0.3,
-      "delta": 0.3,
-      "direction": "stable"
-    },
-    {
-      "tag": "ethereum",
       "prior_per_100": 0.0,
       "current_per_100": 0.3,
       "delta": 0.3,
@@ -287,6 +287,13 @@
     },
     {
       "tag": "biology",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
+      "tag": "crypto-analysis",
       "prior_per_100": 0.0,
       "current_per_100": 0.1,
       "delta": 0.1,
@@ -441,6 +448,13 @@
     },
     {
       "tag": "market-rotation",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
+      "tag": "market-trends",
       "prior_per_100": 0.0,
       "current_per_100": 0.1,
       "delta": 0.1,
@@ -640,36 +654,36 @@
     {
       "tag": "ai-strategy",
       "prior_per_100": 0.0,
-      "current_per_100": 83.7,
-      "delta": 83.7,
+      "current_per_100": 83.6,
+      "delta": 83.6,
       "direction": "rising"
     },
     {
       "tag": "industry-news",
       "prior_per_100": 0.0,
-      "current_per_100": 59.6,
-      "delta": 59.6,
+      "current_per_100": 59.8,
+      "delta": 59.8,
       "direction": "rising"
     },
     {
       "tag": "career",
       "prior_per_100": 0.0,
-      "current_per_100": 38.7,
-      "delta": 38.7,
-      "direction": "rising"
-    },
-    {
-      "tag": "productivity",
-      "prior_per_100": 0.0,
-      "current_per_100": 30.1,
-      "delta": 30.1,
+      "current_per_100": 38.5,
+      "delta": 38.5,
       "direction": "rising"
     },
     {
       "tag": "opinion",
       "prior_per_100": 0.0,
-      "current_per_100": 29.7,
-      "delta": 29.7,
+      "current_per_100": 30.0,
+      "delta": 30.0,
+      "direction": "rising"
+    },
+    {
+      "tag": "productivity",
+      "prior_per_100": 0.0,
+      "current_per_100": 29.9,
+      "delta": 29.9,
       "direction": "rising"
     }
   ],
