@@ -1,180 +1,194 @@
 {
-  "generated_at": "2026-12-27T04:20:00Z",
+  "generated_at": "2026-12-28T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-09-29",
-      "2026-12-27"
+      "2026-09-30",
+      "2026-12-28"
     ],
     "prior": [
-      "2026-07-01",
-      "2026-09-28"
+      "2026-07-02",
+      "2026-09-29"
     ]
   },
   "tags": [
     {
-      "tag": "ai-strategy",
-      "prior_per_100": 0.0,
-      "current_per_100": 83.6,
-      "delta": 83.6,
-      "direction": "rising"
-    },
-    {
-      "tag": "industry-news",
-      "prior_per_100": 0.0,
-      "current_per_100": 59.8,
-      "delta": 59.8,
-      "direction": "rising"
-    },
-    {
-      "tag": "career",
-      "prior_per_100": 0.0,
-      "current_per_100": 38.5,
-      "delta": 38.5,
-      "direction": "rising"
-    },
-    {
       "tag": "opinion",
-      "prior_per_100": 0.0,
-      "current_per_100": 30.0,
-      "delta": 30.0,
+      "prior_per_100": 6.0,
+      "current_per_100": 41.6,
+      "delta": 35.6,
       "direction": "rising"
     },
     {
       "tag": "productivity",
-      "prior_per_100": 0.0,
-      "current_per_100": 29.9,
-      "delta": 29.9,
-      "direction": "rising"
+      "prior_per_100": 52.9,
+      "current_per_100": 19.3,
+      "delta": -33.6,
+      "direction": "fading"
     },
     {
-      "tag": "ai-tools",
-      "prior_per_100": 0.0,
-      "current_per_100": 25.1,
-      "delta": 25.1,
-      "direction": "rising"
+      "tag": "career",
+      "prior_per_100": 56.2,
+      "current_per_100": 30.6,
+      "delta": -25.6,
+      "direction": "fading"
     },
     {
-      "tag": "ai-agents",
-      "prior_per_100": 0.0,
-      "current_per_100": 23.0,
-      "delta": 23.0,
-      "direction": "rising"
-    },
-    {
-      "tag": "ai-safety",
-      "prior_per_100": 0.0,
-      "current_per_100": 16.6,
-      "delta": 16.6,
-      "direction": "rising"
-    },
-    {
-      "tag": "ethics-safety",
-      "prior_per_100": 0.0,
-      "current_per_100": 14.4,
-      "delta": 14.4,
+      "tag": "industry-news",
+      "prior_per_100": 46.8,
+      "current_per_100": 66.1,
+      "delta": 19.3,
       "direction": "rising"
     },
     {
       "tag": "llm-fundamentals",
-      "prior_per_100": 0.0,
-      "current_per_100": 14.3,
-      "delta": 14.3,
+      "prior_per_100": 1.1,
+      "current_per_100": 19.9,
+      "delta": 18.8,
       "direction": "rising"
     },
     {
       "tag": "coding",
-      "prior_per_100": 0.0,
-      "current_per_100": 12.2,
-      "delta": 12.2,
-      "direction": "rising"
+      "prior_per_100": 24.7,
+      "current_per_100": 6.5,
+      "delta": -18.2,
+      "direction": "fading"
+    },
+    {
+      "tag": "ai-strategy",
+      "prior_per_100": 89.6,
+      "current_per_100": 80.5,
+      "delta": -9.1,
+      "direction": "fading"
+    },
+    {
+      "tag": "ai-tools",
+      "prior_per_100": 29.0,
+      "current_per_100": 22.8,
+      "delta": -6.2,
+      "direction": "stable"
+    },
+    {
+      "tag": "ethics-safety",
+      "prior_per_100": 18.4,
+      "current_per_100": 12.3,
+      "delta": -6.1,
+      "direction": "stable"
     },
     {
       "tag": "tutorials",
-      "prior_per_100": 0.0,
-      "current_per_100": 8.2,
-      "delta": 8.2,
-      "direction": "rising"
+      "prior_per_100": 12.1,
+      "current_per_100": 6.3,
+      "delta": -5.8,
+      "direction": "stable"
+    },
+    {
+      "tag": "ai-safety",
+      "prior_per_100": 14.8,
+      "current_per_100": 17.1,
+      "delta": 2.3,
+      "direction": "stable"
     },
     {
       "tag": "crypto",
       "prior_per_100": 0.0,
-      "current_per_100": 1.5,
-      "delta": 1.5,
+      "current_per_100": 2.3,
+      "delta": 2.3,
+      "direction": "stable"
+    },
+    {
+      "tag": "product-management",
+      "prior_per_100": 1.6,
+      "current_per_100": 0.1,
+      "delta": -1.5,
       "direction": "stable"
     },
     {
       "tag": "bitcoin",
       "prior_per_100": 0.0,
-      "current_per_100": 0.8,
-      "delta": 0.8,
+      "current_per_100": 1.3,
+      "delta": 1.3,
+      "direction": "stable"
+    },
+    {
+      "tag": "ai-agents",
+      "prior_per_100": 21.9,
+      "current_per_100": 22.9,
+      "delta": 1.0,
       "direction": "stable"
     },
     {
       "tag": "prompting",
+      "prior_per_100": 1.4,
+      "current_per_100": 0.4,
+      "delta": -1.0,
+      "direction": "stable"
+    },
+    {
+      "tag": "market-analysis",
       "prior_per_100": 0.0,
       "current_per_100": 0.7,
       "delta": 0.7,
       "direction": "stable"
     },
     {
-      "tag": "product-management",
+      "tag": "economics",
       "prior_per_100": 0.0,
       "current_per_100": 0.6,
       "delta": 0.6,
       "direction": "stable"
     },
     {
-      "tag": "economics",
-      "prior_per_100": 0.0,
-      "current_per_100": 0.4,
-      "delta": 0.4,
-      "direction": "stable"
-    },
-    {
       "tag": "ethereum",
       "prior_per_100": 0.0,
-      "current_per_100": 0.4,
-      "delta": 0.4,
+      "current_per_100": 0.6,
+      "delta": 0.6,
       "direction": "stable"
     },
     {
       "tag": "macro",
       "prior_per_100": 0.0,
-      "current_per_100": 0.4,
-      "delta": 0.4,
-      "direction": "stable"
-    },
-    {
-      "tag": "market-analysis",
-      "prior_per_100": 0.0,
-      "current_per_100": 0.4,
-      "delta": 0.4,
-      "direction": "stable"
-    },
-    {
-      "tag": "defi",
-      "prior_per_100": 0.0,
-      "current_per_100": 0.3,
-      "delta": 0.3,
-      "direction": "stable"
-    },
-    {
-      "tag": "math",
-      "prior_per_100": 0.0,
-      "current_per_100": 0.3,
-      "delta": 0.3,
+      "current_per_100": 0.6,
+      "delta": 0.6,
       "direction": "stable"
     },
     {
       "tag": "philosophy",
       "prior_per_100": 0.0,
-      "current_per_100": 0.3,
-      "delta": 0.3,
+      "current_per_100": 0.5,
+      "delta": 0.5,
+      "direction": "stable"
+    },
+    {
+      "tag": "defi",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.4,
+      "delta": 0.4,
+      "direction": "stable"
+    },
+    {
+      "tag": "math",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.4,
+      "delta": 0.4,
+      "direction": "stable"
+    },
+    {
+      "tag": "strategy",
+      "prior_per_100": 0.3,
+      "current_per_100": 0.0,
+      "delta": -0.3,
       "direction": "stable"
     },
     {
       "tag": "blockchain",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.2,
+      "delta": 0.2,
+      "direction": "stable"
+    },
+    {
+      "tag": "crypto-analysis",
       "prior_per_100": 0.0,
       "current_per_100": 0.2,
       "delta": 0.2,
@@ -203,9 +217,9 @@
     },
     {
       "tag": "innovation",
-      "prior_per_100": 0.0,
-      "current_per_100": 0.2,
-      "delta": 0.2,
+      "prior_per_100": 0.3,
+      "current_per_100": 0.1,
+      "delta": -0.2,
       "direction": "stable"
     },
     {
@@ -224,9 +238,9 @@
     },
     {
       "tag": "leadership",
-      "prior_per_100": 0.0,
-      "current_per_100": 0.2,
-      "delta": 0.2,
+      "prior_per_100": 0.3,
+      "current_per_100": 0.1,
+      "delta": -0.2,
       "direction": "stable"
     },
     {
@@ -287,13 +301,6 @@
     },
     {
       "tag": "biology",
-      "prior_per_100": 0.0,
-      "current_per_100": 0.1,
-      "delta": 0.1,
-      "direction": "stable"
-    },
-    {
-      "tag": "crypto-analysis",
       "prior_per_100": 0.0,
       "current_per_100": 0.1,
       "delta": 0.1,
@@ -434,6 +441,13 @@
     },
     {
       "tag": "macro-outlook",
+      "prior_per_100": 0.0,
+      "current_per_100": 0.1,
+      "delta": 0.1,
+      "direction": "stable"
+    },
+    {
+      "tag": "market-cycle",
       "prior_per_100": 0.0,
       "current_per_100": 0.1,
       "delta": 0.1,
@@ -601,13 +615,6 @@
       "direction": "stable"
     },
     {
-      "tag": "strategy",
-      "prior_per_100": 0.0,
-      "current_per_100": 0.1,
-      "delta": 0.1,
-      "direction": "stable"
-    },
-    {
       "tag": "supplements",
       "prior_per_100": 0.0,
       "current_per_100": 0.1,
@@ -652,42 +659,57 @@
   ],
   "top_rising": [
     {
-      "tag": "ai-strategy",
-      "prior_per_100": 0.0,
-      "current_per_100": 83.6,
-      "delta": 83.6,
+      "tag": "opinion",
+      "prior_per_100": 6.0,
+      "current_per_100": 41.6,
+      "delta": 35.6,
       "direction": "rising"
     },
     {
       "tag": "industry-news",
-      "prior_per_100": 0.0,
-      "current_per_100": 59.8,
-      "delta": 59.8,
+      "prior_per_100": 46.8,
+      "current_per_100": 66.1,
+      "delta": 19.3,
       "direction": "rising"
     },
     {
-      "tag": "career",
-      "prior_per_100": 0.0,
-      "current_per_100": 38.5,
-      "delta": 38.5,
-      "direction": "rising"
-    },
-    {
-      "tag": "opinion",
-      "prior_per_100": 0.0,
-      "current_per_100": 30.0,
-      "delta": 30.0,
-      "direction": "rising"
-    },
-    {
-      "tag": "productivity",
-      "prior_per_100": 0.0,
-      "current_per_100": 29.9,
-      "delta": 29.9,
+      "tag": "llm-fundamentals",
+      "prior_per_100": 1.1,
+      "current_per_100": 19.9,
+      "delta": 18.8,
       "direction": "rising"
     }
   ],
-  "top_fading": [],
+  "top_fading": [
+    {
+      "tag": "productivity",
+      "prior_per_100": 52.9,
+      "current_per_100": 19.3,
+      "delta": -33.6,
+      "direction": "fading"
+    },
+    {
+      "tag": "career",
+      "prior_per_100": 56.2,
+      "current_per_100": 30.6,
+      "delta": -25.6,
+      "direction": "fading"
+    },
+    {
+      "tag": "coding",
+      "prior_per_100": 24.7,
+      "current_per_100": 6.5,
+      "delta": -18.2,
+      "direction": "fading"
+    },
+    {
+      "tag": "ai-strategy",
+      "prior_per_100": 89.6,
+      "current_per_100": 80.5,
+      "delta": -9.1,
+      "direction": "fading"
+    }
+  ],
   "concepts": {
     "published_total": 125,
     "current_window": 47,
