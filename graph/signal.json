@@ -1,85 +1,92 @@
 {
-  "generated_at": "2026-12-29T04:20:00Z",
+  "generated_at": "2026-12-30T04:20:00Z",
   "mode": "mtime",
   "windows": {
     "current": [
-      "2026-10-01",
-      "2026-12-29"
+      "2026-10-02",
+      "2026-12-30"
     ],
     "prior": [
-      "2026-07-03",
-      "2026-09-30"
+      "2026-07-04",
+      "2026-10-01"
     ]
   },
   "tags": [
     {
       "tag": "opinion",
-      "prior_per_100": 7.9,
-      "current_per_100": 43.1,
+      "prior_per_100": 8.3,
+      "current_per_100": 43.5,
       "delta": 35.2,
       "direction": "rising"
     },
     {
       "tag": "productivity",
-      "prior_per_100": 48.8,
-      "current_per_100": 19.2,
-      "delta": -29.6,
-      "direction": "fading"
-    },
-    {
-      "tag": "career",
-      "prior_per_100": 51.4,
-      "current_per_100": 31.6,
-      "delta": -19.8,
+      "prior_per_100": 48.3,
+      "current_per_100": 19.1,
+      "delta": -29.2,
       "direction": "fading"
     },
     {
       "tag": "industry-news",
       "prior_per_100": 47.4,
-      "current_per_100": 67.2,
-      "delta": 19.8,
+      "current_per_100": 67.5,
+      "delta": 20.1,
       "direction": "rising"
     },
     {
+      "tag": "career",
+      "prior_per_100": 50.7,
+      "current_per_100": 31.6,
+      "delta": -19.1,
+      "direction": "fading"
+    },
+    {
       "tag": "coding",
-      "prior_per_100": 23.3,
-      "current_per_100": 6.0,
-      "delta": -17.3,
+      "prior_per_100": 23.1,
+      "current_per_100": 5.9,
+      "delta": -17.2,
       "direction": "fading"
     },
     {
       "tag": "llm-fundamentals",
-      "prior_per_100": 6.2,
-      "current_per_100": 18.5,
-      "delta": 12.3,
+      "prior_per_100": 6.8,
+      "current_per_100": 18.2,
+      "delta": 11.4,
       "direction": "rising"
     },
     {
       "tag": "ai-strategy",
-      "prior_per_100": 89.7,
+      "prior_per_100": 89.6,
       "current_per_100": 79.9,
-      "delta": -9.8,
+      "delta": -9.7,
       "direction": "fading"
     },
     {
       "tag": "ethics-safety",
-      "prior_per_100": 18.8,
-      "current_per_100": 11.7,
-      "delta": -7.1,
+      "prior_per_100": 18.6,
+      "current_per_100": 11.6,
+      "delta": -7.0,
       "direction": "stable"
     },
     {
       "tag": "tutorials",
-      "prior_per_100": 11.5,
+      "prior_per_100": 11.3,
       "current_per_100": 6.2,
-      "delta": -5.3,
+      "delta": -5.1,
       "direction": "stable"
     },
     {
       "tag": "ai-tools",
-      "prior_per_100": 27.2,
-      "current_per_100": 23.3,
-      "delta": -3.9,
+      "prior_per_100": 27.4,
+      "current_per_100": 23.0,
+      "delta": -4.4,
+      "direction": "stable"
+    },
+    {
+      "tag": "ai-agents",
+      "prior_per_100": 24.5,
+      "current_per_100": 21.4,
+      "delta": -3.1,
       "direction": "stable"
     },
     {
@@ -90,17 +97,10 @@
       "direction": "stable"
     },
     {
-      "tag": "ai-agents",
-      "prior_per_100": 23.8,
-      "current_per_100": 21.9,
-      "delta": -1.9,
-      "direction": "stable"
-    },
-    {
       "tag": "ai-safety",
-      "prior_per_100": 17.3,
-      "current_per_100": 15.8,
-      "delta": -1.5,
+      "prior_per_100": 17.5,
+      "current_per_100": 15.7,
+      "delta": -1.8,
       "direction": "stable"
     },
     {
@@ -660,53 +660,53 @@
   "top_rising": [
     {
       "tag": "opinion",
-      "prior_per_100": 7.9,
-      "current_per_100": 43.1,
+      "prior_per_100": 8.3,
+      "current_per_100": 43.5,
       "delta": 35.2,
       "direction": "rising"
     },
     {
       "tag": "industry-news",
       "prior_per_100": 47.4,
-      "current_per_100": 67.2,
-      "delta": 19.8,
+      "current_per_100": 67.5,
+      "delta": 20.1,
       "direction": "rising"
     },
     {
       "tag": "llm-fundamentals",
-      "prior_per_100": 6.2,
-      "current_per_100": 18.5,
-      "delta": 12.3,
+      "prior_per_100": 6.8,
+      "current_per_100": 18.2,
+      "delta": 11.4,
       "direction": "rising"
     }
   ],
   "top_fading": [
     {
       "tag": "productivity",
-      "prior_per_100": 48.8,
-      "current_per_100": 19.2,
-      "delta": -29.6,
+      "prior_per_100": 48.3,
+      "current_per_100": 19.1,
+      "delta": -29.2,
       "direction": "fading"
     },
     {
       "tag": "career",
-      "prior_per_100": 51.4,
+      "prior_per_100": 50.7,
       "current_per_100": 31.6,
-      "delta": -19.8,
+      "delta": -19.1,
       "direction": "fading"
     },
     {
       "tag": "coding",
-      "prior_per_100": 23.3,
-      "current_per_100": 6.0,
-      "delta": -17.3,
+      "prior_per_100": 23.1,
+      "current_per_100": 5.9,
+      "delta": -17.2,
       "direction": "fading"
     },
     {
       "tag": "ai-strategy",
-      "prior_per_100": 89.7,
+      "prior_per_100": 89.6,
       "current_per_100": 79.9,
-      "delta": -9.8,
+      "delta": -9.7,
       "direction": "fading"
     }
   ],
